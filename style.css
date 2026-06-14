@@ -1,0 +1,364 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background: radial-gradient(circle at top,
+        #0b1020,
+        #05070f,
+        #000
+    );
+
+    color:white;
+    overflow:hidden;
+}
+
+/* ===================== SCREENS ===================== */
+
+.screen{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hidden{
+    display:none !important;
+}
+
+/* ===================== TITLE ===================== */
+
+.gameTitle{
+
+    font-size:4rem;
+    font-weight:900;
+
+    letter-spacing:5px;
+
+    color:#fff;
+
+    text-shadow:
+    0 0 10px #ff2d2d,
+    0 0 30px #ff2d2d,
+    0 0 60px #ff2d2d;
+
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:
+        0 0 10px #ff2d2d,
+        0 0 20px #ff2d2d;
+    }
+    to{
+        text-shadow:
+        0 0 25px #ff2d2d,
+        0 0 60px #ff2d2d,
+        0 0 100px #ff2d2d;
+    }
+}
+
+.subtitle{
+    margin-top:15px;
+    opacity:.7;
+}
+
+/* ===================== BUTTONS ===================== */
+
+button{
+    cursor:pointer;
+    transition:.2s;
+    border:none;
+}
+
+/* START BUTTON */
+.mainBtn{
+    margin-top:25px;
+    padding:15px 35px;
+
+    font-size:18px;
+    font-weight:bold;
+
+    background:#ff2d2d;
+    color:white;
+
+    border-radius:12px;
+
+    box-shadow:0 0 20px #ff2d2d;
+}
+
+.mainBtn:hover{
+    transform:scale(1.08);
+}
+
+/* ===================== TOP BAR ===================== */
+
+.topBar{
+    position:absolute;
+    top:15px;
+    left:15px;
+    right:15px;
+
+    display:flex;
+    justify-content:space-between;
+
+    font-size:22px;
+}
+
+/* ===================== STAGE ===================== */
+
+.stageContainer{
+    margin-top:70px;
+}
+
+#stageText{
+    font-size:28px;
+    font-weight:bold;
+}
+
+#checkpointText{
+    margin-top:8px;
+    color:#ffd54f;
+}
+
+/* ===================== XP ===================== */
+
+.xpBar{
+    width:80%;
+    max-width:500px;
+    height:14px;
+
+    background:#222;
+    border-radius:20px;
+
+    overflow:hidden;
+    margin:20px auto 5px auto;
+}
+
+#xpFill{
+    width:0%;
+    height:100%;
+
+    background:linear-gradient(90deg,#00ffd5,#00ff6a);
+
+    transition:.4s;
+}
+
+#xpText{
+    font-size:14px;
+    opacity:.8;
+}
+
+/* ===================== TARGET ===================== */
+
+.targetContainer{
+    margin-top:25px;
+}
+
+.targetLabel{
+    opacity:.7;
+}
+
+#targetTime{
+    font-size:30px;
+    margin-top:5px;
+
+    color:#00ffd5;
+
+    text-shadow:0 0 15px #00ffd5;
+}
+
+/* ===================== TIMER ===================== */
+
+#timer{
+    font-size:70px;
+    font-weight:900;
+
+    margin-top:25px;
+
+    transition:.3s;
+}
+
+/* ===== TIME DIFFICULTY ===== */
+
+.blur1{ filter:blur(1px); }
+.blur2{ filter:blur(3px); }
+.blur3{ filter:blur(5px); }
+.blur4{ filter:blur(8px); }
+
+.hiddenTimer{
+    opacity:0;
+}
+
+/* ===================== COMBO ===================== */
+
+#comboContainer{
+    margin-top:15px;
+
+    color:#ff9800;
+    font-weight:bold;
+}
+
+/* ===================== BUTTON GAME ===================== */
+
+.buttonArea{
+    margin-top:30px;
+}
+
+#timeButton{
+
+    width:220px;
+    height:220px;
+
+    border-radius:50%;
+
+    font-size:28px;
+    font-weight:bold;
+
+    color:white;
+
+    background:radial-gradient(circle,#ff5c5c,#ff0000);
+
+    box-shadow:
+    0 0 20px red,
+    0 0 60px red;
+
+    transition:.15s;
+}
+
+#timeButton:active{
+    transform:scale(.92);
+}
+
+/* ===================== MESSAGE ===================== */
+
+#messageBox{
+    margin-top:20px;
+    font-size:18px;
+    min-height:25px;
+}
+
+/* ===================== LUCKY SPIN ===================== */
+
+#spinBtn{
+
+    margin-top:15px;
+
+    padding:10px 25px;
+
+    border-radius:10px;
+
+    background:gold;
+
+    font-weight:bold;
+
+    box-shadow:0 0 15px gold;
+}
+
+/* ===================== MODAL ===================== */
+
+.modal{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.85);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.modalContent{
+    background:#1c2235;
+
+    padding:25px;
+    border-radius:15px;
+
+    width:85%;
+    max-width:350px;
+
+    text-align:center;
+}
+
+/* ===================== WIN SCREEN ===================== */
+
+#winScreen h1{
+    font-size:70px;
+}
+
+#shareBtn{
+    margin-top:15px;
+    background:#00d4ff;
+    padding:12px 20px;
+    border-radius:10px;
+}
+
+#restartBtn{
+    margin-top:10px;
+    background:#ff2d2d;
+    padding:12px 20px;
+    border-radius:10px;
+}
+
+/* ===================== ACHIEVEMENT ===================== */
+
+#achievementPopup{
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+
+    background:#ffd54f;
+    color:black;
+
+    padding:10px 20px;
+    border-radius:12px;
+
+    display:none;
+}
+
+/* ===================== BOSS POPUP ===================== */
+
+#bossStagePopup{
+    position:fixed;
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    font-size:40px;
+    font-weight:900;
+
+    color:red;
+
+    display:none;
+
+    text-shadow:0 0 20px red;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+@media(max-width:600px){
+
+    #timer{
+        font-size:55px;
+    }
+
+    #timeButton{
+        width:180px;
+        height:180px;
+    }
+
+    .gameTitle{
+        font-size:3rem;
+    }
+}

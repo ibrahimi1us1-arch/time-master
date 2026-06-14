@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Time Master 50</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= START SCREEN ================= -->
+<div id="startScreen" class="screen">
+
+    <h1 class="gameTitle">TIME MASTER</h1>
+
+    <p class="subtitle">
+        أوقف الوقت في اللحظة الصحيحة
+    </p>
+
+    <button id="playBtn" class="mainBtn">
+        ▶️ ابدأ اللعب
+    </button>
+
+</div>
+
+<!-- ================= GAME SCREEN ================= -->
+<div id="gameScreen" class="screen hidden">
+
+    <!-- TOP BAR -->
+    <div class="topBar">
+
+        <div id="hearts">❤️❤️❤️</div>
+
+        <div id="gems">💎 0</div>
+
+    </div>
+
+    <!-- LEVEL + CHECKPOINT -->
+    <div class="stageContainer">
+
+        <div id="stageText">المرحلة 1 / 50</div>
+
+        <div id="checkpointText">نقطة الحفظ: 1</div>
+
+    </div>
+
+    <!-- XP BAR -->
+    <div class="xpBar">
+        <div id="xpFill"></div>
+    </div>
+
+    <div id="xpText">Level 1</div>
+
+    <!-- TARGET -->
+    <div class="targetContainer">
+
+        <div class="targetLabel">أوقف الوقت عند:</div>
+
+        <div id="targetTime">5.00 ثانية</div>
+
+    </div>
+
+    <!-- TIMER -->
+    <div id="timerContainer">
+        <div id="timer">0</div>
+    </div>
+
+    <!-- COMBO -->
+    <div id="comboContainer">🔥 Combo x0</div>
+
+    <!-- MAIN BUTTON -->
+    <div class="buttonArea">
+        <button id="timeButton">START</button>
+    </div>
+
+    <!-- MESSAGE -->
+    <div id="messageBox"></div>
+
+    <!-- LUCKY SPIN -->
+    <button id="spinBtn">🎰 Lucky Spin</button>
+
+</div>
+
+<!-- ================= WIN SCREEN ================= -->
+<div id="winScreen" class="screen hidden">
+
+    <h1>🏆</h1>
+
+    <h2>مبروك! أنهيت اللعبة</h2>
+
+    <p>أنت سيد الوقت الحقيقي</p>
+
+    <button id="shareBtn">📤 مشاركة الإنجاز</button>
+
+    <button id="restartBtn">إعادة اللعب</button>
+
+</div>
+
+<!-- ================= HEARTS MODAL ================= -->
+<div id="heartModal" class="modal hidden">
+
+    <div class="modalContent">
+
+        <h2>انتهت القلوب 💔</h2>
+
+        <p>شاهد إعلان أو ارجع لنقطة الحفظ</p>
+
+        <button id="watchAdBtn">🎥 إعلان</button>
+
+        <button id="checkpointBtn">🔄 Checkpoint</button>
+
+    </div>
+
+</div>
+
+<!-- ================= ACHIEVEMENT ================= -->
+<div id="achievementPopup"></div>
+
+<!-- ================= BOSS POPUP ================= -->
+<div id="bossStagePopup">🔥 STAGE 🔥</div>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="script.js"></script>
+
+</body>
+</html>
